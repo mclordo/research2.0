@@ -45,6 +45,8 @@ TEST_WATERS/
     episFormula/     Generated episode datasets (CSV per episode)
     script/          Data preprocessing and episode generation
   docs/            Paper, presentations and sources
+    Paper/           Manuscript, revised versions and supplement
+    Review/          Responses to the reviewers and revised figures
   script/          Offline RL training and evaluation notebooks
   requirements.txt Python dependencies
   README.md
